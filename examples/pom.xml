@@ -5,10 +5,10 @@
          https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <groupId>dev.sivalabs</groupId>
-    <artifactId>examples</artifactId>
+    <artifactId>tc-jooq-plugin-examples</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <packaging>pom</packaging>
-    <name>examples</name>
+    <name>tc-jooq-plugin-examples</name>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -16,6 +16,12 @@
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
         <maven.compiler.release>${java.version}</maven.compiler.release>
+        <testcontainers.version>2.0.5</testcontainers.version>
+        <testcontainers-jooq-codegen-maven-plugin.version>1.0.1</testcontainers-jooq-codegen-maven-plugin.version>
+        <jooq.version>3.21.10</jooq.version>
+        <postgresql.version>42.7.15</postgresql.version>
+        <mysql-connector-j.version>26.10.0</mysql-connector-j.version>
+        <mariadb-java-client.version>4.0.0</mariadb-java-client.version>
     </properties>
 
     <modules>
