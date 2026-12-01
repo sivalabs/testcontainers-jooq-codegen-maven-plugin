@@ -1,0 +1,35 @@
+[tools]
+java = "temurin-21"
+maven = "3.10.2"
+
+[settings]
+lockfile = true
+
+[tasks.default]
+description = "Run all the tests"
+depends = ["test"]
+
+[tasks.help]
+description = "List available tasks"
+run = "mise tasks"
+quiet = true
+
+[tasks.format]
+description = "Formats code"
+run = "./mvnw spotless:apply"
+
+[tasks.test]
+description = "Run all the tests"
+depends = ["format"]
+run = "./mvnw clean verify"
+
+[tasks.verify]
+description = "Run verification checks"
+run = "./mvnw -ntp verify"
+
+[tasks.test_examples]
+description = "Test example applications"
+run = [
+  './mvnw clean install',
+  'cd examples && mvn clean verify',
+]
